@@ -273,6 +273,6 @@ Como mejoras futuras se podrían incorporar:
 
 ## Autor
 
-Daniel Alejandro Ramírez Hernández
-Andre Michel Marin Espinoza
-Marcos Rodolfo Macias Mondragon
+Daniel Alejandro Ramírez Hernández-
+Andre Michel Marin Espinoza-
+Marcos Rodolfo Macías Mondragón
