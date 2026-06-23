@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Archivos temporales de Spark
+*.crc
+_SUCCESS
+.sparkStaging/
+
+# Datos procesados que se regeneran con el pipeline
+data/processed/
+
+# Archivos del sistema
+.DS_Store
